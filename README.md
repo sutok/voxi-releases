@@ -44,7 +44,7 @@ rm -f  ~/Library/Preferences/com.shinyudo.voxi.plist  # 設定（任意）
 
 - [利用規約](https://ai-transcribe-5ad04.web.app/legal/terms/)
 - [プライバシーポリシー](https://ai-transcribe-5ad04.web.app/legal/privacy/)
-- [特定商取引法に基づく表記](https://ai-transcribe-5ad04.web.app/legal/tokushoho/)
+- [特定商取引法に基づく表記](https://voxi.shinyudo.com/tokushoho.html)
 - お問い合わせ：info@shinyudo.com
 
 ---
@@ -89,5 +89,5 @@ rm -f  ~/Library/Preferences/com.shinyudo.voxi.plist  # settings (optional)
 
 - [Terms of Service](https://ai-transcribe-5ad04.web.app/legal/terms/)
 - [Privacy Policy](https://ai-transcribe-5ad04.web.app/legal/privacy/)
-- [Specified Commercial Transaction Act notation](https://ai-transcribe-5ad04.web.app/legal/tokushoho/)
+- [Specified Commercial Transaction Act notation](https://voxi.shinyudo.com/tokushoho.html)
 - Contact: info@shinyudo.com
