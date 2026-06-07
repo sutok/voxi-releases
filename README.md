@@ -40,6 +40,13 @@ rm -f  ~/Library/Preferences/com.shinyudo.voxi.plist  # 設定（任意）
 
 > モデルだけなら、アプリの「設定 → ダウンロード済みデータ → ダウンロード済みモデルを削除」からも消せます。
 
+### 法的情報
+
+- [利用規約](https://ai-transcribe-5ad04.web.app/legal/terms/)
+- [プライバシーポリシー](https://ai-transcribe-5ad04.web.app/legal/privacy/)
+- [特定商取引法に基づく表記](https://ai-transcribe-5ad04.web.app/legal/tokushoho/)
+- お問い合わせ：info@shinyudo.com
+
 ---
 
 <a id="english"></a>
@@ -77,3 +84,10 @@ rm -f  ~/Library/Preferences/com.shinyudo.voxi.plist  # settings (optional)
 ```
 
 > To delete only the model, you can also use the app's "Settings → Downloaded data → Delete downloaded model."
+
+### Legal
+
+- [Terms of Service](https://ai-transcribe-5ad04.web.app/legal/terms/)
+- [Privacy Policy](https://ai-transcribe-5ad04.web.app/legal/privacy/)
+- [Specified Commercial Transaction Act notation](https://ai-transcribe-5ad04.web.app/legal/tokushoho/)
+- Contact: info@shinyudo.com
