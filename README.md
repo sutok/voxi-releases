@@ -15,11 +15,11 @@
 
 **[➡ 最新版をダウンロード（Releases）](https://github.com/sutok/voxi-releases/releases/latest)**
 
-- `Voxi.dmg` — Apple Silicon（M1 以降）専用（Developer ID 署名・公証済み）。Intel Mac は現在非対応です。
+- `Voxi.dmg` — Apple Silicon・Intel 両対応のユニバーサルバイナリ（Developer ID 署名・公証済み）
 
 ### 動作環境
 
-- macOS 13.0 以降 / Apple Silicon（M1 以降）専用
+- macOS 13.0 以降 / Apple Silicon・Intel 両対応
 - 初回起動時に Whisper medium モデル（約1.4GB）を自動ダウンロードします（以降はキャッシュを再利用）。
 
 ### インストール
@@ -60,11 +60,11 @@ with Whisper (WhisperKit / CoreML), and inserts the text at your cursor.
 
 **[➡ Download the latest version (Releases)](https://github.com/sutok/voxi-releases/releases/latest)**
 
-- `Voxi.dmg` — Apple Silicon (M1 or later) only (Developer ID signed & notarized). Intel Macs are not currently supported.
+- `Voxi.dmg` — Universal binary for both Apple Silicon and Intel (Developer ID signed & notarized)
 
 ### Requirements
 
-- macOS 13.0 or later / Apple Silicon (M1 or later) only
+- macOS 13.0 or later / Apple Silicon and Intel
 - On first launch, the Whisper medium model (about 1.4 GB) is downloaded automatically (cached for subsequent runs).
 
 ### Install
